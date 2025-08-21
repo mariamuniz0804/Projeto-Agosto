@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+
+<body>
+
+    <body>
+        <header class="logo">
+            <img src="assets/img/logo.png" alt="Logo  ToDo List">
+        </header>
+
+        <main>
+            <section class="nova-tarefa">
+                <form id="formCadastroTarefa">
+                    <input type="text" name="tarefa" required minlength="2" placeholder="Adicione uma nova tarefa">
+
+                    <button type="submit" class="nova-tarefa-botao">
+                        Criar
+                        <img src="assets/img/adicionar.png" alt="Icone de Criar Tarefa">
+                    </button>
+                </form>
+            </section>
+
+            <section class="tarefas-concluidas">
+                <div>
+                    <p>Tarefas criadas</p>
+                    <span id="numTarefas" class="criadas">12</span>
+                </div>
+
+                <div>
+                    <p>Concluídas</p>
+                    <span id="numConcluidas" class="concluidas">10</span>
+                </div>
+
+
+                <div>
+                    <input type="text" id="inputBusca" placeholder="Busque por Tarefas">
+                </div>
+            </section>
+
+            <section id="semTarefas">
+                <img src="assets/img/icone-sem-tarefa.png" alt="Icone quando não possui tarefas">
+                <h3>Você ainda não tem tarefas cadastradas</h3>
+                <p>Crie tarefas e organizeseus itens a fazer</p>
+            </section>
+
+            <section id="listaTarefas">
+                <div>
+                    <button title="Concluir Tarefa"></button>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt placeat commodi consequuntur
+                        vel a iste hic optio, laudantium ab voluptate magni ipsam error laborum sunt aspernatur id.
+                        Optio, velit cupiditate.</p>
+                    <button title="Excluir Tarefa">
+                        <img src="assets/img/lixeira.png" alt="Icone Lixeira" </button>
+
+                </div>
+            </section>
+        </main>
+        <script src="assets/js/app.js"></script>
+    </body>
+
+</html>
